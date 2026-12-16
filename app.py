@@ -99,7 +99,7 @@ def ask_groq(prompt, key):
         raise RuntimeError("The Groq package is not installed. Install requirements.txt first.")
     client = Groq(api_key=key)
     response = client.chat.completions.create(
-        model=openai/gpt-oss-120b",
+        model="openai/gpt-oss-120b",
         messages=[
             {
                 "role": "system",
