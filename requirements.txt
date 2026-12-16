@@ -1,5 +1,0 @@
-streamlit>=1.36.0
-Pillow>=10.0.0
-numpy>=1.26.0
-opencv-python-headless>=4.9.0
-pyembroidery>=1.5.1
